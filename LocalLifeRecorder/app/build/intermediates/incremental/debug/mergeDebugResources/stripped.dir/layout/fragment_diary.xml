@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 心情日记模块主布局 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- 添加按钮 -->
+    <Button
+        android:id="@+id/btn_add_diary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/margin_normal"
+        android:text="写日记"
+        android:textSize="@dimen/text_size_normal" />
+
+    <!-- 日记列表 -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_diaries"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="@dimen/padding_small" />
+
+</LinearLayout>

@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "com.localife.recorder.app-mergeDebugResources-41:/layout/dialog_add_habit.xml",
+        "source": "com.localife.recorder.app-main-44:/layout/dialog_add_habit.xml"
+    },
+    {
+        "merged": "com.localife.recorder.app-mergeDebugResources-41:/layout/item_habit.xml",
+        "source": "com.localife.recorder.app-main-44:/layout/item_habit.xml"
+    },
+    {
+        "merged": "com.localife.recorder.app-mergeDebugResources-41:/layout/fragment_diary.xml",
+        "source": "com.localife.recorder.app-main-44:/layout/fragment_diary.xml"
+    },
+    {
+        "merged": "com.localife.recorder.app-mergeDebugResources-41:/layout/activity_main.xml",
+        "source": "com.localife.recorder.app-main-44:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.localife.recorder.app-mergeDebugResources-41:/layout/fragment_account.xml",
+        "source": "com.localife.recorder.app-main-44:/layout/fragment_account.xml"
+    },
+    {
+        "merged": "com.localife.recorder.app-mergeDebugResources-41:/layout/dialog_add_record.xml",
+        "source": "com.localife.recorder.app-main-44:/layout/dialog_add_record.xml"
+    },
+    {
+        "merged": "com.localife.recorder.app-mergeDebugResources-41:/layout/fragment_habit.xml",
+        "source": "com.localife.recorder.app-main-44:/layout/fragment_habit.xml"
+    },
+    {
+        "merged": "com.localife.recorder.app-mergeDebugResources-41:/layout/item_account_record.xml",
+        "source": "com.localife.recorder.app-main-44:/layout/item_account_record.xml"
+    },
+    {
+        "merged": "com.localife.recorder.app-mergeDebugResources-41:/layout/item_diary.xml",
+        "source": "com.localife.recorder.app-main-44:/layout/item_diary.xml"
+    },
+    {
+        "merged": "com.localife.recorder.app-mergeDebugResources-41:/layout/dialog_add_diary.xml",
+        "source": "com.localife.recorder.app-main-44:/layout/dialog_add_diary.xml"
+    }
+]

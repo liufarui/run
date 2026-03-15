@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorBackground">#F5F5F5</color>
+    <color name="colorOnError">#FFFFFF</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorPrimary">#2196F3</color>
+    <color name="colorPrimaryVariant">#1976D2</color>
+    <color name="colorSecondary">#FF9800</color>
+    <color name="colorSecondaryVariant">#F57C00</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <dimen name="card_corner_radius">8dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="margin_large">24dp</dimen>
+    <dimen name="margin_normal">16dp</dimen>
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="padding_large">24dp</dimen>
+    <dimen name="padding_normal">16dp</dimen>
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="text_size_large">18sp</dimen>
+    <dimen name="text_size_normal">14sp</dimen>
+    <dimen name="text_size_small">12sp</dimen>
+    <dimen name="text_size_title">20sp</dimen>
+    <string name="add_record">记一笔</string>
+    <string name="already_checked_today">今日已打卡</string>
+    <string name="amount">金额</string>
+    <string name="app_name">本地生活记录助手</string>
+    <string name="cancel">取消</string>
+    <string name="category">分类</string>
+    <string name="category_dining">餐饮</string>
+    <string name="category_other">其他</string>
+    <string name="category_shopping">购物</string>
+    <string name="category_transport">交通</string>
+    <string name="check_in">打卡</string>
+    <string name="check_in_success">打卡成功</string>
+    <string name="checked_in">已打卡</string>
+    <string name="confirm">确认</string>
+    <string name="consecutive_days">连续天数</string>
+    <string name="create_habit">创建习惯</string>
+    <string name="date">日期</string>
+    <string name="delete">删除</string>
+    <string name="delete_success">删除成功</string>
+    <string name="edit">编辑</string>
+    <string name="expense">支出</string>
+    <string name="habit_name">习惯名称</string>
+    <string name="income">收入</string>
+    <string name="month_expense">当月支出</string>
+    <string name="month_income">当月收入</string>
+    <string name="mood_anxious">烦躁</string>
+    <string name="mood_calm">平静</string>
+    <string name="mood_happy">开心</string>
+    <string name="mood_sad">难过</string>
+    <string name="mood_surprised">惊喜</string>
+    <string name="please_input_amount">请输入金额</string>
+    <string name="please_input_habit_name">请输入习惯名称</string>
+    <string name="remark">备注</string>
+    <string name="save">保存</string>
+    <string name="save_success">保存成功</string>
+    <string name="tab_account">记账</string>
+    <string name="tab_diary">日记</string>
+    <string name="tab_habit">打卡</string>
+    <string name="today_check">今日</string>
+    <style name="PrimaryButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">16sp</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+    <style name="TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">12dp</item>
+    </style>
+    <style name="Theme.LocalLifeRecorder" parent="Theme.MaterialComponents.Light.NoActionBar">
+        
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorSecondaryVariant">@color/colorSecondaryVariant</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnError">@color/colorOnError</item>
+    </style>
+</resources>

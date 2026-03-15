@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">本地生活记录助手</string>
+    
+    <!-- 底部导航标签 -->
+    <string name="tab_account">记账</string>
+    <string name="tab_diary">日记</string>
+    <string name="tab_habit">打卡</string>
+    
+    <!-- 通用文本 -->
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="edit">编辑</string>
+    <string name="confirm">确认</string>
+    
+    <!-- 记账相关 -->
+    <string name="income">收入</string>
+    <string name="expense">支出</string>
+    <string name="amount">金额</string>
+    <string name="category">分类</string>
+    <string name="remark">备注</string>
+    <string name="date">日期</string>
+    <string name="add_record">记一笔</string>
+    <string name="month_income">当月收入</string>
+    <string name="month_expense">当月支出</string>
+    
+    <!-- 分类 -->
+    <string name="category_dining">餐饮</string>
+    <string name="category_transport">交通</string>
+    <string name="category_shopping">购物</string>
+    <string name="category_other">其他</string>
+    
+    <!-- 心情标签 -->
+    <string name="mood_happy">开心</string>
+    <string name="mood_sad">难过</string>
+    <string name="mood_calm">平静</string>
+    <string name="mood_anxious">烦躁</string>
+    <string name="mood_surprised">惊喜</string>
+    
+    <!-- 习惯打卡 -->
+    <string name="habit_name">习惯名称</string>
+    <string name="create_habit">创建习惯</string>
+    <string name="check_in">打卡</string>
+    <string name="checked_in">已打卡</string>
+    <string name="consecutive_days">连续天数</string>
+    <string name="today_check">今日</string>
+    
+    <!-- 提示语 -->
+    <string name="save_success">保存成功</string>
+    <string name="delete_success">删除成功</string>
+    <string name="check_in_success">打卡成功</string>
+    <string name="please_input_amount">请输入金额</string>
+    <string name="please_input_habit_name">请输入习惯名称</string>
+    <string name="already_checked_today">今日已打卡</string>
+</resources>

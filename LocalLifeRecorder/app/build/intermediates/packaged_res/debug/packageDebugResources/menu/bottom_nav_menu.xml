@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 底部导航菜单 -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <item
+        android:id="@+id/nav_account"
+        android:icon="@drawable/ic_account"
+        android:title="@string/tab_account" />
+    
+    <item
+        android:id="@+id/nav_diary"
+        android:icon="@drawable/ic_diary"
+        android:title="@string/tab_diary" />
+    
+    <item
+        android:id="@+id/nav_habit"
+        android:icon="@drawable/ic_habit"
+        android:title="@string/tab_habit" />
+
+</menu>
